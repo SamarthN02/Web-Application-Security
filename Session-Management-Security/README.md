@@ -198,7 +198,18 @@ Target-identifying information and sensitive authentication data have been inten
 
 No actual session identifiers, credentials or authentication cookie values are disclosed.
 
-## 11. References
+## 11. Key Learnings
+
+Through this assessment, I developed a better understanding of:
+
+- How HTTP sessions maintain authenticated user state.
+- How session identifiers are used in cookie-based authentication.
+- The security differences between session fixation and session hijacking.
+- How logout and session invalidation affect authenticated sessions.
+- How cookie attributes contribute to session security.
+- The importance of documenting test observations without making unsupported vulnerability claims.
+
+## 12. References
 
 1. [OWASP – Session Fixation](https://owasp.org/www-community/attacks/Session_fixation)
 2. [OWASP – Session Management Cheat Sheet](https://owasp.org/www-project-cheat-sheets/cheatsheets/Session_Management_Cheat_Sheet.html)
