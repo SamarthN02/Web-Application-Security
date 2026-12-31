@@ -27,7 +27,7 @@ Practical checks were performed to examine session behaviour across separate bro
 
 Target-identifying information has intentionally been withheld to respect privacy and avoid unnecessary disclosure.
 
-No actual authentication credentials, session identifiers or cookie values are included in this documentation.
+No authentication credentials, actual session identifiers or sensitive cookie values are included in this documentation.
 
 ## 3. Technical Background
 
@@ -104,7 +104,7 @@ Used to create separate browser sessions, observe cookie behaviour and examine s
 
 ## 6. Security Testing Methodology
 
-Three practical checks were performed to understand session lifecycle behaviour.
+Three checks were performed to understand session lifecycle behaviour.
 
 ### Test 1: Logout Session Invalidation Across Browsers
 
@@ -148,7 +148,7 @@ A session that has been invalidated server-side should no longer provide authent
 
 **Expected Security Behaviour:**
 
-Independent authenticated sessions should receive distinct, unpredictable session identifiers.
+Independent authenticated sessions should receive distinct session identifiers. These identifiers should also be sufficiently random and unpredictable.
 
 ## 7. Assessment Observations and Results
 
@@ -158,9 +158,9 @@ The three checks were performed to examine session invalidation, cookie reuse an
 
 | Test | Assessment Area | Outcome |
 |---|---|---|
-| Test 1 | Logout Session Invalidation | No vulnerability identified |
-| Test 2 | Cookie Reuse After Logout | No vulnerability identified |
-| Test 3 | Session Identifier Uniqueness | No vulnerability identified |
+| Test 1 | Logout Session Invalidation | No issue observed during the test |
+| Test 2 | Cookie Reuse After Logout | No issue observed during the test |
+| Test 3 | Session Identifier Uniqueness | No issue observed during the test |
 
 These results are limited to the specific checks performed and do not establish that the application is free from all session-management vulnerabilities.
 
@@ -188,15 +188,19 @@ The assessment provided practical exposure to browser-based cookie inspection an
 
 Session fixation and session hijacking were studied as security concepts. The three validation checks should not be interpreted as comprehensive tests for either vulnerability.
 
+Comparing session identifiers can establish whether they differ, but does not independently establish their randomness or unpredictability.
+
 No claim is made that the application is completely secure.
 
 ## 10. Responsible Testing Statement
 
 Testing was limited to controlled account activity and the stated assessment scope.
 
-Target-identifying information and sensitive authentication data have been intentionally excluded from this public documentation.
+Target-identifying information and sensitive authentication data have intentionally been excluded from this public documentation.
 
 No actual session identifiers, credentials or authentication cookie values are disclosed.
+
+Active testing activities should only be performed within an authorized testing scope.
 
 ## 11. Key Learnings
 
